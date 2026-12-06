@@ -566,7 +566,7 @@ function solveCube(cube: Cubie, nodesPerCube: number): number[] {
 }
 
 // ---------------------------------------------------------------- driver
-const NODES_PER_CUBE = 6000000;
+const NODES_PER_CUBE = 4000000;
 
 function main(): void {
   buildMoveTables();
